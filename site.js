@@ -21,6 +21,7 @@ var CABINET = {
   mantes    : { adresse:"3 place Saint-Maclou 78200 MANTES-LA-JOLIE", tel:"01.30.33.41.78", telLien:"+33130334178" },
   limay     : { adresse:"17 rue de l'Église 78520 LIMAY",             tel:"01.34.77.09.81", telLien:"+33134770981" },
   email     : "cabinet.abello@orange.fr",
+  horaires  : "Bureaux ouverts du lundi au vendredi, de 8 h 30 à 12 h et de 13 h 30 à 17 h 30",
   logoOge   : "images/logo-geometre-expert-noir-gris-20cm-site-cabinet-abello.jpg",
   logo      : "images/logo-boussole-cabinet-abello-geometre-expert.jpg",
   /* Réseaux sociaux affichés dans le pied de page (ajoutés le 23/08/2026).
@@ -179,6 +180,7 @@ var VIGNETTES = [
       '<p><strong>' + c.nom + '</strong> — ' + c.qualite + ' / ' + c.forme + ' / n° SIRET : ' + c.siret + ' / ' + c.rcs + '</p>' +
       '<p>ABELLO Olivier, Géomètre-Expert, ' + c.oge + ' / Bureau principal : ' + c.mantes.adresse + ' — ' + c.mantes.tel +
       ' / Bureau secondaire : ' + c.limay.adresse + ' — ' + c.limay.tel + '</p>' +
+      '<p>' + c.horaires + '</p>' +
       '<p><a href="mailto:' + c.email + '">' + c.email + '</a></p>' +
       htmlReseaux() +
       '<p class="pied-liens"><a href="mentions-legales.html">Mentions légales</a>' +
