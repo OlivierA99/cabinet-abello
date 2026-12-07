@@ -90,15 +90,15 @@ var CONTACT = { libelle:"Devis et contact", url:"devis.html" };
    --------------------------------------------------------------------- */
 
 var VIGNETTES = [
-  { nom:"Bornage",      url:"bornage.html",      img:"images/borne-pied-limite-propriete-bornage-abello.jpg" },
-  { nom:"Division",     url:"division.html",     img:"images/division-propriete-geometre-abello.jpg" },
-  { nom:"Topographie",  url:"topographie.html",  img:"images/plan-topographique-echelle-1-500-abello.jpg" },
+  { nom:"Bornage",      url:"bornage.html",      img:"images/mini/borne-pied-limite-propriete-bornage-abello-240.jpg" },
+  { nom:"Division",     url:"division.html",     img:"images/mini/division-propriete-geometre-abello-240.jpg" },
+  { nom:"Topographie",  url:"topographie.html",  img:"images/mini/plan-topographique-echelle-1-500-abello-240.jpg" },
   { nom:"Implantation", url:"implantation.html", img:"images/piquet-et-clou-geometre-abello.jpg" },
-  { nom:"Bâtiments",    url:"releves.html",      img:"images/releve-interieur-station-totale-abello.jpg" },
+  { nom:"Bâtiments",    url:"releves.html",      img:"images/mini/releve-interieur-station-totale-abello-240.jpg" },
   { nom:"Cubatures",    url:"cubatures.html",    img:"images/modele-numerique-terrain-calcul-cubature-abello.jpg" },
-  { nom:"Moyens",       url:"moyens-techniques.html", img:"images/scanner-3d-faro-focus-cabinet-abello.jpg" },
-  { nom:"Archives",     url:"archives.html",     img:"images/plan-division-archives-1976-abello.jpg" },
-  { nom:"Activités",    url:"activites.html",    img:"images/plan-chemin-des-tranchees-vignette-activites-abello.jpg", type:"plan" }
+  { nom:"Moyens",       url:"moyens-techniques.html", img:"images/mini/scanner-3d-faro-focus-cabinet-abello-240.jpg" },
+  { nom:"Archives",     url:"archives.html",     img:"images/mini/plan-division-archives-1976-abello-240.jpg" },
+  { nom:"Activités",    url:"activites.html",    img:"images/mini/plan-chemin-des-tranchees-vignette-activites-abello-260.jpg", type:"plan" }
 ];
 
 /* =====================================================================
