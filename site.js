@@ -41,7 +41,7 @@ var CABINET = {
 
 var MENU = [
   { nom:"Le cabinet", sous:[
-    { nom:"Accueil",             url:"index.html",            note:"Retour à la page d'accueil" },
+    { nom:"Accueil",             url:"/",                     note:"Retour à la page d'accueil" },
     { nom:"Présentation",        url:"presentation.html",     note:"Le cabinet depuis 1975" },
     { nom:"Le Géomètre-Expert",  url:"geometre-expert.html",  note:"Un officier public de la propriété foncière" },
     { nom:"Moyens techniques",   url:"moyens-techniques.html",note:"Station totale, GNSS, scanner 3D" },
@@ -108,7 +108,7 @@ var VIGNETTES = [
   var ici = (location.pathname.split('/').pop() || 'index.html');
 
   function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-  function actuel(u){ return u === ici; }
+  function actuel(u){ return u === ici || (u === '/' && ici === 'index.html'); }
 
   /* ---------- MENU ---------- */
   function htmlMenu() {
@@ -133,7 +133,7 @@ var VIGNETTES = [
 
   function htmlEntete() {
     return '<div class="grille">' +
-      '<a class="logo-bloc" href="index.html"><img src="' + CABINET.logo + '" alt="Cabinet ABELLO — logo boussole">' +
+      '<a class="logo-bloc" href="/"><img src="' + CABINET.logo + '" alt="Cabinet ABELLO — logo boussole">' +
       '<span><span class="nom">Cabinet ABELLO</span><br><span class="sous">' + CABINET.qualite + '</span></span></a>' +
       htmlMenu() +
       '<div class="entete-droite"><a class="email-btn" href="' + esc(CONTACT.url) + '">' + esc(CONTACT.libelle) + '</a></div>' +
@@ -182,7 +182,7 @@ var VIGNETTES = [
       '<p><a href="mailto:' + c.email + '">' + c.email + '</a></p>' +
       htmlReseaux() +
       '<p class="pied-liens"><a href="mentions-legales.html">Mentions légales</a>' +
-      '<a href="confidentialite.html">Politique de confidentialité</a><a href="index.html">Accueil</a></p>' +
+      '<a href="confidentialite.html">Politique de confidentialité</a><a href="/">Accueil</a></p>' +
       '</div>';
   }
 
