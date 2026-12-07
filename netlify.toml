@@ -16,3 +16,143 @@
   to = "/cubatures.html"
   status = 301
   force = true
+
+# Meme regle pour les autres pages du sitemap (hors accueil, traitee a part).
+
+[[redirects]]
+  from = "/presentation"
+  to = "/presentation.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/geometre-expert"
+  to = "/geometre-expert.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/archives"
+  to = "/archives.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/moyens-techniques"
+  to = "/moyens-techniques.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/recrutement"
+  to = "/recrutement.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/activites"
+  to = "/activites.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/bornage"
+  to = "/bornage.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/division"
+  to = "/division.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/division-construire"
+  to = "/division-construire.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dmpc"
+  to = "/dmpc.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/servitudes"
+  to = "/servitudes.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/copropriete"
+  to = "/copropriete.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/eddv"
+  to = "/eddv.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/topographie"
+  to = "/topographie.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/implantation"
+  to = "/implantation.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/releves"
+  to = "/releves.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/auscultation"
+  to = "/auscultation.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/permis-amenager"
+  to = "/permis-amenager.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/autorisations-urbanisme"
+  to = "/autorisations-urbanisme.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/combien-coute-un-bornage"
+  to = "/combien-coute-un-bornage.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/devis"
+  to = "/devis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/mentions-legales"
+  to = "/mentions-legales.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/confidentialite"
+  to = "/confidentialite.html"
+  status = 301
+  force = true
