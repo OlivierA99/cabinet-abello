@@ -7,3 +7,12 @@
 
 [build.processing.html]
   pretty_urls = false
+
+# Adresses sans ".html" : redirection permanente vers la forme officielle.
+# "force = true" est necessaire, car Netlify sert sinon le fichier cubatures.html
+# directement a l'adresse /cubatures. Essai sur une seule page avant de generaliser.
+[[redirects]]
+  from = "/cubatures"
+  to = "/cubatures.html"
+  status = 301
+  force = true
