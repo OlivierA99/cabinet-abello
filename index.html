@@ -187,6 +187,15 @@ nav.principal>ul{flex-wrap:wrap;justify-content:flex-end}
 @media (max-width:520px){ .logo-bloc img{width:78px} }
 .vignette.inactive a{cursor:default}
 .vignette.inactive a:hover{transform:none;box-shadow:0 4px 18px rgba(0,0,0,.22);border-color:rgba(242,237,227,.55)}
+.texte-accueil { max-width:var(--colonne); margin:1.6rem auto 0; padding:1.2rem 2.4rem 3rem;
+  background:rgba(250,248,244,.66); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); border-radius:8px; color:#4a463f; }
+.texte-accueil .colonne { max-width:760px; margin:0 auto; }
+.texte-accueil h2 { margin:2.4rem 0 .8rem; font-size:1.3rem; }
+.texte-accueil p { margin:.6rem 0; font-size:1.02rem; }
+.texte-accueil a { color:var(--bleu-acier); }
+.texte-accueil .appel { text-align:center; margin-top:2rem; }
+.texte-accueil .appel a { display:inline-block; background:var(--bleu-acier); color:#fff; padding:.7rem 1.4rem; border-radius:24px; text-decoration:none; font-weight:600; }
+@media (max-width:640px){ .texte-accueil { padding:1rem 1.2rem 2.4rem; } }
 </style>
 <script type="application/ld+json">
 {
@@ -394,6 +403,49 @@ nav.principal>ul{flex-wrap:wrap;justify-content:flex-end}
   </ul>
 </section>
 
+<section class="texte-accueil" aria-label="Le cabinet en quelques mots">
+  <div class="colonne">
+    <h2>Votre géomètre-expert dans le Mantois</h2>
+    <p>Installé à Mantes-la-Jolie, place Saint-Maclou, et à Limay, rue de l'Église, le Cabinet ABELLO
+       est une société de géomètres-experts inscrite au tableau de l'Ordre des Géomètres-Experts, dirigée
+       par Olivier ABELLO. Les deux bureaux travaillent sur les mêmes dossiers et vous reçoivent du lundi
+       au vendredi, de 8 h 30 à 12 h et de 13 h 30 à 17 h 30.</p>
+
+    <h2>Fixer vos limites, diviser votre terrain</h2>
+    <p>Le géomètre-expert est le seul professionnel habilité à fixer les limites d'une propriété foncière.
+       Nous réalisons le <a href="bornage.html">bornage</a> de votre terrain, la
+       <a href="division.html">division de propriété</a> pour vendre ou construire, le
+       <a href="dmpc.html">document d'arpentage</a> qui met à jour le cadastre, et nous vous accompagnons
+       dans vos <a href="autorisations-urbanisme.html">autorisations d'urbanisme</a> et vos
+       <a href="permis-amenager.html">permis d'aménager</a>.</p>
+
+    <h2>Mesurer, relever, implanter</h2>
+    <p><a href="topographie.html">Plans topographiques</a>, <a href="releves.html">relevés d'intérieurs
+       et de façades</a> au scanner 3D, <a href="implantation.html">implantation</a> de constructions,
+       <a href="cubatures.html">cubatures</a> : nous produisons les plans techniques dont ont besoin
+       architectes, maîtres d'ouvrage, entreprises et collectivités.</p>
+
+    <h2>Copropriété et division en volumes</h2>
+    <p>Pour mettre un immeuble en copropriété ou modifier un règlement existant, nous établissons
+       l'<a href="copropriete.html">état descriptif de division et les tantièmes</a>, ainsi que les
+       mesurages loi Carrez. Pour les ensembles immobiliers complexes, nous réalisons la
+       <a href="eddv.html">division en volumes</a>.</p>
+
+    <h2>Où intervenons-nous ?</h2>
+    <p>Pour le foncier : Mantes-la-Jolie, Limay, le Mantois et la vallée de la Seine, jusqu'aux plateaux
+       du Vexin et du Drouais, ainsi que les communes proches de l'Eure et du Val-d'Oise. Pour la
+       topographie, les relevés d'architecture et la copropriété : tout Paris et l'Ouest de
+       l'Île-de-France.</p>
+
+    <h2>Un fonds d'archives depuis 1922</h2>
+    <p>Les <a href="archives.html">archives du cabinet</a> remontent à 1922. Sur un très grand nombre de
+       communes du secteur, nous avons déjà le plan : un atout pour retrouver une borne, un alignement
+       ou une limite ancienne.</p>
+
+    <p class="appel"><a href="devis.html">Demander un devis</a></p>
+  </div>
+</section>
+
 <footer class="pied"><div>
   <img class="pied-logo" src="data:image/jpeg;base64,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" alt="Géomètre-Expert — Conseiller, Valoriser, Garantir">
   <p>Cabinet ABELLO Olivier — Géomètre-Expert / S.E.L.A.R.L. inscrite au tableau de l'Ordre
@@ -401,6 +453,7 @@ nav.principal>ul{flex-wrap:wrap;justify-content:flex-end}
   <p>ABELLO Olivier, Géomètre-Expert, membre de l'Ordre des Géomètres-Experts n°5456 /
      Bureau principal : 3 place Saint-Maclou 78200 MANTES-LA-JOLIE — 01.30.33.41.78 /
      Bureau secondaire : 17 rue de l'Église 78520 LIMAY — 01.34.77.09.81</p>
+  <p>Bureaux ouverts du lundi au vendredi, de 8 h 30 à 12 h et de 13 h 30 à 17 h 30</p>
   <p><a href="mailto:cabinet.abello@orange.fr">cabinet.abello@orange.fr</a></p>
 </div></footer>
 

@@ -169,3 +169,11 @@
   to = "/"
   status = 301
   force = true
+
+# Cache des images : le navigateur d'un visiteur qui revient les garde 7 jours
+# au lieu de redemander chaque image au serveur. Une image remplacee sous le meme
+# nom peut donc rester en ancienne version jusqu'a 7 jours chez ce visiteur.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
