@@ -156,3 +156,16 @@
   to = "/confidentialite.html"
   status = 301
   force = true
+
+# Accueil : une seule adresse, la racine du site.
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/index"
+  to = "/"
+  status = 301
+  force = true
